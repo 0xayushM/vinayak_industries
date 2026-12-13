@@ -7,6 +7,8 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { HiChatBubbleLeftRight, HiUsers, HiAcademicCap, HiCheckBadge, HiWrench, HiBolt, HiComputerDesktop, HiStar, HiArrowTrendingUp, HiBeaker, HiCheckCircle, HiUserGroup } from "react-icons/hi2";
 import CTASection from "@/components/CTASection";
+import FactsTable from "@/components/FactsTable";
+import { ONE_LINE_PITCH } from "@/lib/facts";
 import teamData from '@/data/team.json';
 import infrastructureData from '@/data/infrastructure.json';
 
@@ -135,7 +137,7 @@ export default function AboutPage() {
                   <h2 className="text-heading font-bold text-amber-500 mb-6 font-[family-name:var(--font-carbon)]">WHO WE ARE</h2>
                   <div className="text-copy max-w-2xl space-y-4 text-gray-300 leading-relaxed mb-8">
                     <p>
-                      Vinayak Technoplast is a premier one-stop ecosystem for the global plastic manufacturing industry. Inspired by the engineering vision of Mr. Arjun Kumar Agarwal (IIT-BHU) and driven by Mr. Sandeep Agarwal, we transcend traditional moulding to deliver high-precision, turnkey solutions from concept design to final assemblies all under one roof.
+                      {ONE_LINE_PITCH} Inspired by the engineering vision of Mr. Arjun Kumar Agarwal (IIT-BHU) and driven by Mr. Sandeep Agarwal, we transcend traditional moulding to deliver high-precision, turnkey solutions from concept design to final assemblies all under one roof.
                     </p>
                   </div>
 
@@ -164,6 +166,11 @@ export default function AboutPage() {
                   </div>
                 </div>
               </div>
+            </div>
+
+            {/* Facts sheet: the same figures as lib/facts.ts, /llms.txt and the schema.org data */}
+            <div className="max-w-8xl mx-auto mb-6">
+              <FactsTable />
             </div>
 
             {/* Quality Policy Card - Now White */}
@@ -211,7 +218,7 @@ export default function AboutPage() {
                     { icon: HiArrowTrendingUp, text: "Achieved a sales growth of 25%" },
                     { icon: HiUserGroup, text: "Onboarding additional 20% customers every year" },
                     { icon: HiBeaker, text: "Add ISI Lab For Electrical Accessories" },
-                    { icon: HiCheckCircle, text: "All work done as per ISO, T.S. (I.A.T.F.)" }
+                    { icon: HiCheckCircle, text: "Certified to ISO 9001:2015 and IATF 16949" }
                   ].map((item, index) => (
                     <motion.div 
                       key={index}

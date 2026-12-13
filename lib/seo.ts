@@ -12,6 +12,7 @@
 
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/blog';
+import { FACTS, ONE_LINE_PITCH } from '@/lib/facts';
 
 export const SITE_NAME = 'Vinayak Technoplast';
 export const ORG_ID = `${SITE_URL}/#organization`;
@@ -71,7 +72,7 @@ export function organizationNode(): Node {
     logo: { '@type': 'ImageObject', url: `${SITE_URL}${LOGO.url}`, width: LOGO.width, height: LOGO.height },
     image: `${SITE_URL}/images/bg-image.png`,
     description:
-      'ISO 9001:2015 certified plastic injection moulding manufacturer in New Delhi, India. Designs and builds injection moulds in an in-house tool room, moulds engineering polymers on 30+ machines from 60 to 850 tonnes, and assembles finished products for automotive, EV, electrical, medical, kitchenware and telecom OEMs.',
+      'ISO 9001:2015 and IATF 16949 certified plastic injection moulding manufacturer in New Delhi, India, founded in 1990. Designs and builds injection moulds in an in-house tool room, moulds engineering polymers on 30 machines from 75 to 850 tonnes, and assembles finished products for automotive, EV, electrical, medical, kitchenware and telecom OEMs.',
     email: 'sales@vinayaktechnoplast.com',
     telephone: '+91-9311378904',
     address: {
@@ -90,7 +91,11 @@ export function organizationNode(): Node {
       { '@type': 'ContactPoint', contactType: 'sales', telephone: '+91-9999394814', areaServed: 'IN', hoursAvailable: hoursSpec },
     ],
     sameAs: ['https://www.linkedin.com/company/vinayaktechnoplast'],
-    hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: 'certification', name: 'ISO 9001:2015' },
+    foundingDate: String(FACTS.foundedYear),
+    foundingLocation: { '@type': 'Place', name: 'New Delhi, India' },
+    // AI answers and directories mix Vinayak up with other "Vinayak" firms; say plainly which one this is.
+    disambiguatingDescription: `${ONE_LINE_PITCH} Not to be confused with ${FACTS.notToBeConfusedWith.join(', ')}.`,
+    hasCredential: FACTS.certifications.map((name) => ({ '@type': 'EducationalOccupationalCredential', credentialCategory: 'certification', name })),
     knowsAbout: [
       'Plastic injection moulding',
       'Injection mould design and manufacturing',
@@ -196,7 +201,7 @@ export const SERVICES = {
     'injection-moulding',
     'Injection moulding of engineering polymers',
     'Plastic injection moulding',
-    'High-volume injection moulding on 30+ PLC-controlled machines from 60 to 850 tonnes (Ferromatik, Toshiba, L&T, Shibaura, Bole), with shot weights up to 4,000 g. Materials include polystyrene, nylon, PC, ABS, PMMA, polypropylene and SAN.',
+    'High-volume injection moulding on 30 PLC-controlled machines from 75 to 850 tonnes (Haitian, Shibaura, Milacron, Toshiba, Bole, JSW, L&T), with shot weights up to 4,500 g. Materials include polystyrene, nylon, PC, ABS, PMMA, polypropylene and SAN.',
   ),
   assembly: service(
     '/offerings',

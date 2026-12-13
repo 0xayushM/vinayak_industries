@@ -6,7 +6,7 @@ import linkedinData from '@/data/blogs.json';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import JsonLd from '@/components/JsonLd';
-import { BLOG_PATH, SITE_URL, canonicalFor, formatDate, listPosts, postPath } from '@/lib/blog';
+import { BLOG_PATH, SITE_URL, canonicalFor, displayTitle, formatDate, listPosts, postPath } from '@/lib/blog';
 import { ORG_ID, pageMetadata, pageNodes } from '@/lib/seo';
 
 // Beacon refreshes these pages the moment a post is published (app/api/beacon/revalidate);
@@ -105,7 +105,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
                         {formatDate(p.publishedAt)}
                       </p>
                     ) : null}
-                    <h2 className="text-xl font-semibold leading-snug text-gray-900 group-hover:text-amber-600">{p.title}</h2>
+                    <h2 className="text-xl font-semibold leading-snug text-gray-900 group-hover:text-amber-600">{displayTitle(p)}</h2>
                     <p className="mt-3 line-clamp-3 text-gray-600">{p.excerpt}</p>
                     <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-amber-600">
                       Read more <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
@@ -161,7 +161,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
             name: 'Vinayak Technoplast Blog',
             url: `${SITE_URL}${BLOG_PATH}`,
             publisher: { '@id': ORG_ID },
-            blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: canonicalFor(p), datePublished: p.publishedAt ?? undefined })),
+            blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: displayTitle(p), url: canonicalFor(p), datePublished: p.publishedAt ?? undefined })),
           },
         ]}
       />

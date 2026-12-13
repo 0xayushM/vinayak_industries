@@ -50,6 +50,11 @@ export default function Footer() {
                   Lab & Testing Facilities
                 </Link>
               </li>
+              <li>
+                <Link href="/injection-moulding-company-delhi-ncr" className="text-gray-400 hover:text-amber-500 transition-colors text-sm">
+                  Injection Moulding Company in Delhi NCR
+                </Link>
+              </li>
             </ul>
           </div>
 

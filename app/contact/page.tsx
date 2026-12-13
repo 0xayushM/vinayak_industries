@@ -23,7 +23,7 @@ const NEXT_STEPS = [
 
 const FACTS = [
   { value: "ISO 9001:2015", label: "Certified manufacturer" },
-  { value: "30+", label: "Moulding machines, 60 to 850 T" },
+  { value: "30", label: "Moulding machines, 75 to 850 T" },
   { value: "In-house", label: "Tool room" },
   { value: "35,000 sq. ft.", label: "Facility in Delhi NCR" },
 ];
