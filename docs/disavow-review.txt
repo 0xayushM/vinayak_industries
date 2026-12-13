@@ -1,0 +1,1 @@
+# Domains NOT disavowed (2026-12-12). Check each; add a real spam one to SEED in scripts/build-disavow.mjs and run again.

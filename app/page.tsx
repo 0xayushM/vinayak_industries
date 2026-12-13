@@ -15,7 +15,7 @@ import { pageMetadata, pageNodes } from "@/lib/seo";
 const PAGE = {
   path: '/',
   title: 'Vinayak Technoplast - Plastic Injection Moulding Manufacturer in New Delhi',
-  description: 'ISO 9001:2015 certified plastic injection moulding manufacturer in New Delhi. In-house mould making, 30+ machines from 60 to 850 tonnes and complete assembly for automotive, EV, pharma, kitchenware and electrical OEMs.',
+  description: 'ISO 9001:2015 and IATF 16949 certified plastic injection moulding manufacturer in New Delhi. In-house mould making, 30 machines from 75 to 850 tonnes and complete assembly for automotive, EV, pharma, kitchenware and electrical OEMs.',
 };
 
 export const metadata: Metadata = pageMetadata(PAGE);

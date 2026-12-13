@@ -5,18 +5,18 @@ import { notFound } from 'next/navigation';
 import { ArrowLeft, Calendar, ChevronDown, Clock } from 'lucide-react';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
-import { BLOG_PATH, canonicalFor, formatDate, getPost, readingMinutes } from '@/lib/blog';
+import { BLOG_PATH, canonicalFor, displayTitle, formatDate, getPost, readingMinutes, seoTitle, seoTitleCore } from '@/lib/blog';
 
 export const revalidate = 300;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const post = await getPost((await params).slug);
   if (!post) return { title: 'Post not found | Vinayak Technoplast' };
-  const title = post.meta?.title || post.title;
+  const title = seoTitleCore(post);
   const description = post.meta?.description || post.excerpt;
   const url = canonicalFor(post);
   return {
-    title: `${title} | Vinayak Technoplast`,
+    title: seoTitle(post),
     description,
     alternates: { canonical: url },
     robots: post.meta?.noindex ? { index: false, follow: true } : undefined,
@@ -59,7 +59,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <Link href={BLOG_PATH} className="mb-5 inline-flex items-center gap-1.5 text-sm font-medium text-white/80 hover:text-amber-400">
             <ArrowLeft className="h-4 w-4" aria-hidden="true" /> All posts
           </Link>
-          <h1 className="text-heading font-bold text-white leading-tight font-[family-name:var(--font-carbon)]">{post.title}</h1>
+          <h1 className="text-heading font-bold text-white leading-tight font-[family-name:var(--font-carbon)]">{displayTitle(post)}</h1>
           <p className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/80">
             {post.author ? <span>{post.author}</span> : null}
             {post.publishedAt ? (

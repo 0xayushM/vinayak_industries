@@ -197,7 +197,7 @@ export default function CapabilitiesPage() {
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                         </svg>
                       </div>
-                      <span className="text-gray-700 text-lead"><span className="font-semibold text-amber-500">30 Years of Experience</span> of Processing Engineering Polymers & Various Polymer Compounds</span>
+                      <span className="text-gray-700 text-lead">Processing engineering polymers and polymer compounds <span className="font-semibold text-amber-500">since 1990</span></span>
                     </li>
                     <li className="flex items-start gap-3">
                       <div className="w-6 h-6 bg-amber-500 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
@@ -205,7 +205,7 @@ export default function CapabilitiesPage() {
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                         </svg>
                       </div>
-                      <span className="text-gray-700 text-lead">Over <span className="font-semibold text-amber-500">30 PLC operated</span> injection moulding machines ranging from <span className="font-semibold text-amber-500">60~850 Tonnes</span> available for bulk production</span>
+                      <span className="text-gray-700 text-lead"><span className="font-semibold text-amber-500">30 PLC-operated</span> injection moulding machines from <span className="font-semibold text-amber-500">75 to 850 Tonnes</span> available for bulk production</span>
                     </li>
                     <li className="flex items-start gap-3">
                       <div className="w-6 h-6 bg-amber-500 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
@@ -213,7 +213,7 @@ export default function CapabilitiesPage() {
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                         </svg>
                       </div>
-                      <span className="text-gray-700 text-lead">Range includes make of over 30 Plastic Injection Molding Machines like <span className="font-semibold">Ferromatik, Toshiba, L&T, Shibaura and Bole</span></span>
+                      <span className="text-gray-700 text-lead">Machine makes include <span className="font-semibold">Haitian, Shibaura, Milacron, Toshiba, Bole, JSW and L&T</span></span>
                     </li>
                     <li className="flex items-start gap-3">
                       <div className="w-6 h-6 bg-amber-500 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
@@ -221,7 +221,7 @@ export default function CapabilitiesPage() {
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                         </svg>
                       </div>
-                      <span className="text-gray-700 text-lead">Processing Capability Up to <span className="font-semibold text-amber-500">4000 gms</span> Of Shot Weight</span>
+                      <span className="text-gray-700 text-lead">Shot weights up to <span className="font-semibold text-amber-500">4,500 g</span></span>
                     </li>
                     <li className="flex items-start gap-3">
                       <div className="w-6 h-6 bg-amber-500 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">

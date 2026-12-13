@@ -542,7 +542,7 @@ export default function MouldingPage() {
                   "Full in-house tool room",
                   "DFM review included",
                   "ISO 9001:2015 certified",
-                  "30+ year track record",
+                  "In moulding since 1990",
                 ].map((point, i) => (
                   <div key={i} className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-amber-500 flex-shrink-0 mt-0.5" />

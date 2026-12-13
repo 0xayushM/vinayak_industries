@@ -42,7 +42,7 @@ export default function OfferingsSection() {
                   Our Equipment
                 </h2>
                 <p className="text-gray-300 text-lead mb-8 leading-relaxed">
-                  Our facility houses 30 injection molding machines ranging from 60 to 850 tons, 
+                  Our facility houses 30 injection molding machines ranging from 75 to 850 tonnes, 
                   allowing us to handle a wide variety of project sizes and complexities.
                 </p>
 

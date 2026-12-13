@@ -28,9 +28,9 @@ export default function StatsSection() {
     },
     {
       title: "High-Performance Machines",
-      number: "30+",
+      number: "30",
       unit: "Units",
-      description: "Our facility houses 30+ injection molding machines ranging from 60 to 850 tonnes, allowing us to handle projects of any size and complexity with optimal efficiency."
+      description: "Our facility houses 30 injection molding machines ranging from 75 to 850 tonnes, allowing us to handle projects of any size and complexity with optimal efficiency."
     },
     {
       title: "Zero-Defect OEMs",
@@ -40,9 +40,9 @@ export default function StatsSection() {
     },
     {
       title: "Engineering Precision",
-      number: "3",
-      unit: "Decades",
-      description: "Over 30 years of specialized experience in precision injection molding. Our engineering team has mastered the art of producing complex components with tight tolerances for demanding industries."
+      number: "35+",
+      unit: "Years",
+      description: "In precision injection moulding since 1990. Our engineering team has mastered the art of producing complex components with tight tolerances for demanding industries."
     },
     {
       title: "Toolroom Lead Time",

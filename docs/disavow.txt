@@ -1,0 +1,15 @@
+# Disavow file for www.vinayaktechnoplast.com, built 2026-12-12 by scripts/build-disavow.mjs
+# Spam link network that appeared Oct–Nov 2026 (anchor "Increase Organic Traffic with High Quality … Backlinks") plus URL-shortener and auto-report pages.
+domain:1stcallglasscare.com
+domain:analyticshaven.top
+domain:anchorurl.cloud
+domain:backlinks-checker.com
+domain:blogsphere.top
+domain:businessvocal.com
+domain:bye.fyi
+domain:byteshort.xyz
+domain:dailymusings.top
+domain:factmags.com
+domain:quero.party
+domain:shortenurls.eu
+domain:urls-shortener.eu

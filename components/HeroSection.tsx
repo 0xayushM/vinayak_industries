@@ -97,27 +97,34 @@ export default function HeroSection() {
             variants={fadeInUp}
           >
             <Award className="w-4 h-4 text-amber-400" />
-            <span className="text-amber-400 text-copy font-bold tracking-wider">ISO 9001:2015 CERTIFIED</span>
+            <span className="text-amber-400 text-copy font-bold tracking-wider">ISO 9001:2015 · IATF 16949 CERTIFIED</span>
           </motion.div>
 
-          <motion.h1 
+          {/* The page's one H1 says who we are and what we do (it used to be the word "MANUFACTURING"); the big tagline below stays as it looked */}
+          <motion.h1
+            className="text-copy font-bold uppercase tracking-wider text-white/85 mb-3 font-[family-name:var(--font-korto)]"
+            variants={fadeInUp}
+          >
+            Vinayak Technoplast: plastic injection moulding manufacturer in New Delhi
+          </motion.h1>
+          <motion.p 
             className="text-hero font-bold text-amber-500 leading-[1.05] mb-2 tracking-tight font-[family-name:var(--font-carbon)]"
             variants={fadeInUp}
           >
             MANUFACTURING
-          </motion.h1>
-          <motion.h2 
+          </motion.p>
+          <motion.p 
             className="text-display font-bold text-white leading-[1.05] mb-6 tracking-tight font-[family-name:var(--font-carbon)]"
             variants={fadeInUp}
           >
             FOR THE FUTURE
-          </motion.h2>
+          </motion.p>
           
           <motion.p 
             className="text-lead text-gray-200 font-medium mb-8 max-w-2xl leading-relaxed font-[family-name:var(--font-korto)]"
             variants={fadeInUp}
           >
-            Precision moulds and injection molding solutions powering everything from automotive components to consumer appliances. Trusted by industry leaders worldwide.
+            Since 1990 we build injection moulds in our own tool room, mould parts on 30 machines from 75 to 850 tonnes and assemble finished products for automotive, EV, electrical and appliance OEMs.
           </motion.p>
           <motion.div
             className="flex flex-col sm:flex-row gap-4"

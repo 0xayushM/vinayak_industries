@@ -20,7 +20,7 @@ export default function CapabilitiesSection() {
     },
     {
       title: "Manufacturing Shop Floor",
-      description: "State-of-the-art injection moulding machines from 60 to 650 tons",
+      description: "State-of-the-art injection moulding machines from 75 to 850 tonnes",
       color: "from-green-500 to-green-600"
     },
     {
